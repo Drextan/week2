@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUSIC</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/727/727245.png">
+</head>
+
+<body class="font-[Poppins] bg-gradient-to-t from-[#0000FF] to-[#000000] min-h-screen">
+
+  <!-- Navbar -->
+  <header class="bg-black">
+    <nav class="flex justify-between items-center w-[92%] mx-auto">
+      <div>
+        <a class="text-white w-16 cursor-pointer" href="https://www.youtube.com/watch?v=xvFZjo5PgG0">MUSIC</a>
+      </div>
+      <div
+        class="text-white nav-links duration-500 md:static absolute bg-black md:min-h-fit min-h-[60vh] left-0 top-[-100%] md:w-auto w-full flex items-center px-5">
+        <ul class="flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-8">
+          <li><a class="hover:text-orange-500" href="https://en.wikipedia.org/wiki/Pop_music">POP</a></li>
+          <li><a class="hover:text-orange-500" href="https://en.wikipedia.org/wiki/Rock_music">ROCK</a></li>
+          <li><a class="hover:text-orange-500" href="https://en.wikipedia.org/wiki/Hip-hop">HIP-HOP</a></li>
+          <li><a class="hover:text-orange-500" href="https://en.wikipedia.org/wiki/Electronic_dance_music">EDM</a></li>
+          <li><a class="hover:text-orange-500" href="https://simple.wikipedia.org/wiki/Rhythm_and_blues">R&B</a></li>
+        </ul>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="https://accounts.spotify.com/en/login">
+          <button class="mt-2 bg-[#a6c1ee] text-white px-5 py-2 rounded-full hover:bg-[#87acec]">Sign in</button>
+        </a>
+        <ion-icon onclick="onToggleMenu(this)" name="menu" class="text-3xl cursor-pointer md:hidden"></ion-icon>
+      </div>
+    </nav>
+  </header>
+
+  <script>
+    const navLinks = document.querySelector('.nav-links')
+    function onToggleMenu(e) {
+      e.name = e.name === 'menu' ? 'close' : 'menu'
+      navLinks.classList.toggle('top-[9%]')
+    }
+  </script>
+
+  <!-- Containers Section -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mt-16 mx-10">
+
+    <!-- Container 1 -->
+    <div
+      class="group rounded-2xl bg-gradient-to-r from-blue-500 to-purple-500 transition-all duration-300 ease-in-out transform hover:scale-105 hover:from-black hover:to-black flex flex-col items-start p-6">
+      <h3 class="text-white text-lg font-semibold group-hover:text-green-500 transition-colors duration-300">
+        My Favourite Artist
+      </h3>
+      <hr class="w-full my-2 border-white/50">
+      <p class="text-white text-sm group-hover:text-green-500 transition-colors duration-300">
+        Charles Otto Puth Jr. is an American singer, songwriter, and record producer.
+        Charlie Puth's primary musical genres are Pop and R&B, with his music often incorporating
+        elements of Dance-Pop, Electropop, and even touches of blue-eyed soul. His style is
+        characterized by R&B-influenced pop and a blend of contemporary pop and rock.
+      </p>
+    </div>
+
+    <!-- Container 2 -->
+    <div
+      class="group rounded-2xl bg-gradient-to-r from-blue-500 to-purple-500 transition-all duration-300 ease-in-out transform hover:scale-105 hover:from-black hover:to-black flex flex-col items-start p-6">
+      <h3>
+        <a class="text-white text-lg font-semibold group-hover:text-green-500 transition-colors duration-300"
+          href="https://www.youtube.com/watch?v=7HgJIAUtICU">
+          My Favourite Song
+        </a>
+      </h3>
+
+      <hr class="w-full my-2 border-white/50">
+      <p class="text-white text-sm group-hover:text-green-500 transition-colors duration-300">
+        Vaundy's "Odoriko" (踊り子), meaning "Dancer," is a 2021 Japanese song released through SDR that explores
+        themes of nostalgia, unrequited love, and the transient nature of memories and relationships. The upbeat
+        indie-pop track uses lyrics about memories resurfacing and a desire to preserve connections, even fleeting
+        ones, and it's often described as perfect for road trips.
+      </p>
+    </div>
+
+    <!-- Container 3 -->
+    <div
+      class="group rounded-2xl bg-gradient-to-r from-blue-500 to-purple-500 transition-all duration-300 ease-in-out transform hover:scale-105 hover:from-black hover:to-black flex flex-col items-start p-6">
+      <h3 class="text-white text-lg font-semibold group-hover:text-green-500 transition-colors duration-300">
+        My Taste In Music Is:
+      </h3>
+      <hr class="w-full my-2 border-white/50">
+      <p class="text-white text-sm group-hover:text-green-500 transition-colors duration-300">
+        You enjoy cinematic and orchestral soundscapes that evoke drama and storytelling.
+        Your playlist leans toward emotional, introspective pop with rich melodies and heartfelt themes.
+        Global influences like Indian and Japanese tracks show your openness to diverse musical cultures.
+        You're drawn to experimental, lo-fi, and genre-blending pieces with unique vocal textures.
+        Overall, your taste is atmospheric, expressive, and adventurous—like a soundtrack to both thought and thrill.
+      </p>
+    </div>
+
+    <!-- Container 4 -->
+    <div
+      class="group rounded-2xl bg-gradient-to-r from-blue-500 to-purple-500 transition-all duration-300 ease-in-out transform hover:scale-105 hover:from-black hover:to-black flex flex-col items-start p-6">
+      <h3 class="text-white text-lg font-semibold group-hover:text-green-500 transition-colors duration-300">
+        Why Do I Listen To Music???
+      </h3>
+      <hr class="w-full my-2 border-white/50">
+      <p class="text-white text-sm group-hover:text-green-500 transition-colors duration-300">
+        I listen to music to explore emotion, imagination, and atmosphere—each track a different world. It helps me
+        shift gears, from cinematic intensity to quiet introspection and late-night reflection. I'm drawn to global
+        sounds, experimental blends, and melodies that feel personal yet expansive. Music gives me clarity when I'm
+        thinking, and comfort when I'm feeling. It's my way of staying curious, connected, and creatively charged
+        through every mood and moment.
+      </p>
+    </div>
+
+  </div>
+   <div
+      class="mt-10 mr-10 ml-10 mb-10 mrounded-2xl bg-gradient-to-r from-green-500 to-purple-500 flex flex-col items-start p-6">
+      <h3 class="text-white text-lg font-semibold ">
+        What and Why ?
+      </h3>
+      <hr class="w-full my-2 border-white/50">
+      <p class="text-white text-sm ">
+        Music is more than entertainment—it's a powerful force that shapes our emotions, thoughts, and even our brain
+      chemistry. When we listen to music, our brain lights up in multiple regions: the auditory cortex decodes sound,
+      the limbic system processes emotion, and the motor cortex responds to rhythm. This is why a beat can make us move,
+      and a melody can make us cry.
+
+      Different genres affect us in unique ways. Pop music, with its catchy hooks and upbeat rhythms, boosts
+      dopamine—the feel-good chemical—making us feel energized and happy. Rock, with its intense guitar riffs and
+      dynamic shifts, stimulates adrenaline and emotional release, often giving us that “chills” sensation. Hip-hop
+      engages language centers and rhythm processing, enhancing focus and self-expression. EDM, with its pulsating beats
+      and drops, activates the brain's reward system and can elevate mood and arousal. And R&B, rich in soulful vocals
+      and smooth harmonies, taps into deep emotional memory and relaxation.
+
+      In short, music is a universal language that speaks directly to the brain. It heals, motivates, and connects us—no
+      matter the genre. So whether you're vibing to a pop anthem or zoning out to a mellow R&B track, your brain is
+      dancing right along with you.
+      </p>
+    </div>
+
+</body>
+
+</html>
